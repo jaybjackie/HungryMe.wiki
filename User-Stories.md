@@ -6,5 +6,3 @@ So that (goal | benefit).
 
 Acceptance Criteria:
 * Given that (precondition), When I (do something), Then (describe desired result).
-
-> Just a template. At least 3 stories
