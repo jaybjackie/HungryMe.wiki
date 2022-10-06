@@ -1,1 +1,1 @@
-Welcome to the HewKhaoWa wiki!
+Welcome to the HungryMe wiki!
