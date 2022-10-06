@@ -14,7 +14,7 @@ Then the web application shows the suggested food to the customer.<br>
 
 ### 2. Authentication by Google 
 
-As a **customer**<br>
+As a **customer**, <br>
 I want to easily login by Google authenticating to the website so that I can visit it more frequently. <br>
 
 **Acceptance Criteria:**
@@ -27,7 +27,7 @@ Then, Customers can use their google account to login. <br>
 
 ### 3. Remember me
 
-As a **customer**<br>
+As a **customer**, <br>
 I want to easily login to the website so that I can visit it more frequently.<br>
 
 **Acceptance Criteria:**
