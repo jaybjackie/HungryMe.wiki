@@ -13,7 +13,7 @@ Then the web application shows the suggested food to the visitor. <br>
 
 ### 2. Authentication by Google 
 
-As a **customer**, <br>
+As a **visitor**, <br>
 I want to easily login by Google account to the website. So that I can visit it more frequently. <br>
 
 **Acceptance Criteria:**
