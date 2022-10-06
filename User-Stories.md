@@ -1,7 +1,3 @@
-# HungryMe's User Stories
-
-***
-
 ### 1. Food Suggestion 
 
 As a Customer, <br>
