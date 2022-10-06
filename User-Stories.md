@@ -28,7 +28,7 @@ Then, the visitor can use their google account to login. <br>
 
 As a **visitor**, <br>
 I want to login to the website using the same Google account as the last time I visited. <br>
-So that I don't have to login every time I visit the website. <br>
+So that I don't have to manually login every time I visit the website. <br>
 
 **Acceptance Criteria:**
 
@@ -41,7 +41,7 @@ Then, the website will automatically login and bring the visitor to the homepage
 ### 4. Rate and Review the Menus
 
 As a **visitor**, <br>
-I want to rate and review each menu on the website. <br>
+I want to rate and review some menu on the website. <br>
 So that other visitors can see the rating and comment which will help them decide the dish they want to eat. <br>
 
 **Acceptance Criteria:**
