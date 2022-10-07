@@ -63,3 +63,21 @@ Given that the visitor saw the suggested dish and still can’t decide. <br>
 When the visitor visits the homepage. <br>
 Then, the visitor will see the top-rated dishes chart, which each dish is rated or commented on by other visitors, aside from the suggested one. <br>
 
+***
+
+### 6. Reset Password
+
+As a **visitor**, <br>
+I want to reset my password so that I can login to the website when I forget or get bored of my old password. <br>
+
+**Acceptance Criteria:**
+
+Given that I want to login to the website but I forget my password. <br>
+When I click to reset the password and the website brings me to the reset password page. <br>
+Then, I can reset the password with the new password. <br>
+
+**Acceptance Criteria:**
+
+Given that I am getting bored of my password. <br>
+When I click to reset the password and the website brings me to the reset password page. <br>
+Then, I can reset the password with the new password. <br>
