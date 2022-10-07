@@ -41,7 +41,7 @@ Then, the website will automatically login and bring the visitor to the homepage
 ### 4. Rate and Review the Menus
 
 As a **visitor**, <br>
-I want to rate and review some menu on the website. <br>
+I want to rate and review some menus on the website. <br>
 So that other visitors can see the rating and comment which will help them decide the dish they want to eat. <br>
 
 **Acceptance Criteria:**
