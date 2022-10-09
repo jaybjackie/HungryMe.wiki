@@ -47,7 +47,7 @@ So that other visitors can see the rating and comment which will help them decid
 **Acceptance Criteria:**
 
 Given that the visitor saw the menu on the website and didn’t know if the menu was good or not. <br>
-When the visitor clicks the interesting menu. <br>
+When the visitor clicks the menu they are interested in. <br>
 Then, the page will show the ratings and reviews of the selected menu. <br>
 
 ***
