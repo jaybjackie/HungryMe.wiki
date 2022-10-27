@@ -1,4 +1,4 @@
-## Timeline
+# Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
 |1|10 Oct - 15 Oct.|1. Self study of using tools|Main user stories written, domain model approved by TA.|
