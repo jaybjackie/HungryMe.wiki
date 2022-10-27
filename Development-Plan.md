@@ -1,5 +1,3 @@
-# Development Plan
-
 ## Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
