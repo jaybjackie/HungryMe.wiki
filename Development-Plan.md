@@ -49,3 +49,22 @@ The former version are not good in placing the order of doing tasks. Then, we pu
 
 ## Comparison between the Development Plan versions.
 ![HungryMe-PERT-compare](https://user-images.githubusercontent.com/88821578/198361144-ff09c3ac-e001-4a01-b5f8-c1152a753b8c.png)
+
+# Software Process
+
+Iterative and Incremental Development with 1 week iterations
+Iteration plan with goal, milestones, and tasks updated before start of each iteration
+Project board and Issue Tracker are kept up-to-date and show actual status
+Github Flow to manage development using branches
+Unit testing and code review of all code
+Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
+
+# Technology and Tools
+
+Python - programming language for server-side web application.
+Django web framework used for the application.
+Python extensions as needed, such as python-decouple to externalize configuration.
+Github as source code repository, issue tracking, and automatic testing.
+Github Wiki for project documents.
+Github Project for backlog, tasks, and work management.
+Visual Studio Code IDE for coding.
