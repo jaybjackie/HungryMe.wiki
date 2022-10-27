@@ -1,21 +1,43 @@
 # Development Plan
 
+## Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
-|1|10 Oct - 15 Oct.|1. Self study of using tools|- Main user stories written, domain model approved by TA.|
-|   |   |- Figma, Django, HTML, CSS, Bootstrap|- All docs on project wiki. |
+|1|10 Oct - 15 Oct.|1. Self study of using tools|Main user stories written, domain model approved by TA.|
+|   |   | - Figma, Django, HTML, CSS, Bootstrap|All docs on project wiki. |
 |   |   |2. Design example UX/UI|   |
-|2|17 Oct - 22 Oct.|1. Build Homepage|- Home page can be visited.|
+|2|17 Oct - 22 Oct.|1. Build Homepage|Home page can be visited.|
 |   |   |2. Display a list of menus for you.|List of menu shown on homepage.|
 |   |   |3. Anyone can search for the menu on navigation bar|Users can search for the menu by navigation bar.|
-|3|24 Oct - 29 Oct.|   |   |
-|   |   |   |   |
-|4|31 Oct. - 5 Nov.|   |   |
-|   |   |   |   |
-|   |   |   |   |
-|5|7 Nov. - 12 Nov.|   |   |
-|6|14 Nov - 19 Nov.|   |   |
-|7|21 Nov - 26 Nov.|   |   |
-|8|28 Nov - 2 Dec.|   |   |
+|3|24 Oct - 29 Oct.|1. Users can login, logout and sign Up.|Users can sign up, login, logout.|
+|   |   |2.Add a link to “Login” to the foods index page|   |
+|4|31 Oct. - 5 Nov.|1. Improve the navigation and page layout.|Suggestion feature works.|
+|   |   |2. Externalize configuration data for security and portability.|Authenticated users can rate and review the suggestions menu.|
+|   |   |3. Show the Suggested food|An authenticated user can rate only once.|
+|   |   | - filtered by ingredients, allergy, user’s rating, calories|Rating score visible for everyone.|
+|   |   |4. Users can rate the menu and review the suggestions menu.|   |
+|   |   |5. Users can’t rating again if he is already voted|   |
+|   |   |6. Everyone can see the rating score of each menu.|   |
+|5|7 Nov. - 12 Nov.|1. Build Top Rated-Dished|Pages can open from the External content button.|
+|   |   |2. Build My Cookbook page|   |
+|   |   |3. Build History page|   |
+|   |   |4. Community’s Recipe|   |
+|   |   |5. Embed pages on the External content button on the navigation bar.|   |
+|6|14 Nov - 19 Nov.|1. Deploy web application.|We don’t have to runserver every time we want to use the Web App.|
+|   |   |2. Receive feedback to improve Web App.|Get feedback from users.|
+|7|21 Nov - 26 Nov.|1. Improve the user's experience.|   |
+|   |   |2. Implement the optional features.|   |
+|8|28 Nov - 2 Dec.|Must succeed all main Feature and Add documentation.|Add documentation to the GitHub repository.|
+|   |   |   |Succeed all main features.|
+
 ***
 # Changing in Development Plan
+
+### 1st Version of Development Plan
+In the first version of Development Plan, we are focused on the preparation of pages such as Top-Rated Dishes, Community's Recipe, My Cookbook Page and etc. But most of these page is depending on user and rating. So, we have to do put Login, Signup sooner.
+
+Another reasons was we finished the Menu Detail Page later than expected. So, we thinking of adapting the development plan to become much more suitable for the limited of time
+
+> Gantt Chart of the 1st Version of Development Plan
+![HungryMe-Sitemap - PERT Diagram](https://user-images.githubusercontent.com/88821578/198293667-2429e3df-8e12-4c5c-9640-c61f5e5d6e13.jpeg)
+
