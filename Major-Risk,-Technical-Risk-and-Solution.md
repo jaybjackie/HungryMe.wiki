@@ -14,13 +14,11 @@ Finally, we are understand the process and can populate the data to Django model
 
 Due to many trials and working with fetching data from API. We have exceed the limited of API request quota.
 
-## (Temporary) Solution
+## (First approch) Solution
 
 We use the new API key when it reached the limit.
 
-## (Suggested) Solution 
+##  Solution 
 
 Use **Cache** of values that have queried. <br>
-The **cache** should be transparent to the code, so use an Adapter or Facade.
-
-**PS.** not yet implementing the suggested solution. 
+> We use caching now. Save our time and data so much using Cache.
