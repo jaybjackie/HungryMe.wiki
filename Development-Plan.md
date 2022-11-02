@@ -1,3 +1,5 @@
+The application will be implemented in 8 iterations. Each iteration has a duration of 1 week.
+
 # Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
@@ -9,13 +11,15 @@
 |   |   |3. Anyone can search for the menu on navigation bar|Users can search for the menu by navigation bar.|
 |3|24 Oct - 29 Oct.|1. Users can login, logout and sign Up.|Users can sign up, login, logout.|
 |   |   |2.Add a link to “Login” to the foods index page|   |
-|4|31 Oct. - 5 Nov.|1. Improve the navigation and page layout.|Suggestion feature works.|
-|   |   |2. Externalize configuration data for security and portability.|Authenticated users can rate and review the suggestions menu.|
-|   |   |3. Show the Suggested food|An authenticated user can rate only once.|
-|   |   | - filtered by ingredients, allergy, user’s rating, calories|Rating score visible for everyone.|
-|   |   |4. Users can rate the menu and review the suggestions menu.|   |
-|   |   |5. Users can’t rating again if he is already voted|   |
-|   |   |6. Everyone can see the rating score of each menu.|   |
+|4|31 Oct. - 5 Nov.|1. Login with Google(OAuth)|Suggestion feature works.|
+| |   |2. Register with Google(OAuth)|Authenticated users can rate and review the suggestions menu.|
+| |    |3. Improve the navigation and page layout.|An authenticated user can rate only once.|
+|   |   |4. Externalize configuration data for security and portability.|Rating score visible for everyone.|
+|   |   |5. Show the Suggested food||
+|   |   | - filtered by ingredients, allergy, user’s rating, calories|   |
+|   |   |6. Users can rate the menu and review the suggestions menu.|   |
+|   |   |7. Users can’t rating again if he is already voted|   |
+|   |   |8. Everyone can see the rating score of each menu.|   |
 |5|7 Nov. - 12 Nov.|1. Build Top Rated-Dished|Pages can open from the External content button.|
 |   |   |2. Build My Cookbook page|   |
 |   |   |3. Build History page|   |
