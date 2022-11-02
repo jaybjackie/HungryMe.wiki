@@ -1,1 +1,1 @@
-[[Home]] | [[Development Plan]] | [[Major Risk, Technical Risk and Solution]] | [[User Stories]]
+[[Home]] | [[Development Plan]] | [[Major Risk, Technical Risk and Solution]] | [[User Stories]] | [[Retrospective]] | [[About us]]
