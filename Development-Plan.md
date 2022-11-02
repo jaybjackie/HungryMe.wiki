@@ -34,6 +34,9 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 
 # Changing in Development Plan
 
+### Current Development Plan PERT Diagram
+![Current Dev Plan PERT Diagram](https://lucid.app/publicSegments/view/980f12f6-5ee8-43ba-9976-cc64e5f92591/image.png)
+
 ### 1st Version of Development Plan
 In the first version of Development Plan, we are focused on the preparation of pages such as Top-Rated Dishes, Community's Recipe, My Cookbook Page and etc. But most of these page is depending on user and rating. So, we have to do put Login, Signup sooner.
 
@@ -42,14 +45,13 @@ Another reasons was we finished the Menu Detail Page later than expected. So, we
 > Gantt Chart of the 1st Version of Development Plan
 ![HungryMe-Sitemap - PERT Diagram](https://user-images.githubusercontent.com/88821578/198293667-2429e3df-8e12-4c5c-9640-c61f5e5d6e13.jpeg)
 
-### 2nd Version of Development Plan. (Current Development Plan)
+### 2nd Version of Development Plan.
 The former version are not good in placing the order of doing tasks. Then, we put the Login, Signup tasks to have a authenticated user sooner.
 
 
 > Gantt Chart of the 2nd Version of Development Plan
 ![HungryMe-Sitemap - PERT Diagram-Edited](https://user-images.githubusercontent.com/88821578/198360645-0c845c40-2573-4dfb-a4fe-1ebb22254511.png)
 
-[Click to see Larger PERT Diagram](https://lucid.app/publicSegments/view/980f12f6-5ee8-43ba-9976-cc64e5f92591/image.png)
 
 ## Comparison between the Development Plan versions.
 ![HungryMe-PERT-compare](https://user-images.githubusercontent.com/88821578/198361144-ff09c3ac-e001-4a01-b5f8-c1152a753b8c.png)
