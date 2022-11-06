@@ -16,5 +16,48 @@
    - [ ] One function do one thing.
    - [ ] Descriptive name.
 
+# Summary
+We were doing code review by the feature on 3rd Nov 2022.
+All members were participated. From 4.10 PM until 4.40 PM
+
+## 1. Navigation bar.
+
+### Issue(s)
+
+   - Can't search the exact name using search bar on navigation bar.
+   - Search preview exceed the height of the screen.
+   - Dropdown menus exceed the height of the screen.
+
+## 2. Menu models
+
+### Issue(s)
+
+   Duplicated objects in the database. 
+
+## 3. Menu detail page
+
+### Issues
+
+   Unit of ingredients in menu detail page not shown.
+
+## 4. Index page
+
+### Issue(s)
+
+   Menu that have no picture was shown on Menu for You.
+
+
+## 5. Suggest food of the day
+
+### Issue(s)
+
+Food of the day won't change as it should.
+
+### Suggestion
+Possible cause may be
+
+1.) Admin didn't change the menu of the day.<br>
+2.) Machine receive the old caches. <br>
+
 
 
