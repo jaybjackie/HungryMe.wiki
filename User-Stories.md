@@ -24,11 +24,11 @@ Then, the visitor can use their google account to login. <br>
 
 *** 
 
-### 3. Remember me
+### 3. Authenticate
 
 As a **visitor**, <br>
-I want to login to the website using the same Google account as the last time I visited. <br>
-So that I don't have to manually login every time I visit the website. <br>
+I want to login to the website using username and password. <br>
+So that I can login to the website. <br>
 
 **Acceptance Criteria:**
 
@@ -40,13 +40,13 @@ Then, the website will automatically login and bring the visitor to the homepage
 
 ### 4. Rate and Review the Menus
 
-As a **visitor**, <br>
+As a **authenticated visitor**, <br>
 I want to rate and review some menus on the website. <br>
 So that other visitors can see the rating and comment which will help them decide the dish they want to eat. <br>
 
 **Acceptance Criteria:**
 
-Given that the visitor saw the menu on the website and didn’t know if the menu was good or not. <br>
+Given that the authenticated visitor saw the menu on the website and didn’t know if the menu was good or not. <br>
 When the visitor clicks the menu they are interested in. <br>
 Then, the page will show the ratings and reviews of the selected menu. <br>
 
@@ -65,19 +65,15 @@ Then, the visitor will see the top-rated dishes chart, which each dish is rated 
 
 ***
 
-### 6. Reset Password
+### 6. Create Menu
 
-As a **visitor**, <br>
-I want to reset my password so that I can login to the website when I forget or get bored of my old password. <br>
-
-**Acceptance Criteria:**
-
-Given that I want to login to the website but I forget my password. <br>
-When I click to reset the password and the website brings me to the reset password page. <br>
-Then, I can reset the password with the new password. <br>
+As a **authenticated visitor**, <br>
+I want to create my menu. <br>
+so that other visitors can see my menu as their choices.
 
 **Acceptance Criteria:**
 
-Given that I am getting bored of my password. <br>
-When I click to reset the password and the website brings me to the reset password page. <br>
-Then, I can reset the password with the new password. <br>
+Given that I want to share my menu. <br>
+When I click to create my menu. <br>
+Then, I can add details of my menu. <br>
+
