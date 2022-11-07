@@ -39,3 +39,14 @@
 - Time management
 - Proactive
 
+# Iteration 4 retrospective
+
+## What went well✅
+- Our team make the significant progress.
+
+## What went badly🚫
+- None
+
+## What should improve 💡
+- At this point, many feature require skills. So, we should learn more skill(as we usually do).
+
