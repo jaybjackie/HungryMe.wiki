@@ -38,7 +38,8 @@ All members were participated. From 4.10 PM until 4.40 PM
 
 ### Issues
 
-   Unit of ingredients in menu detail page not shown.
+   1. Unit of ingredients in menu detail page not shown.
+   2. Can not reach detail page if user is not authenticated.
 
 ## 4. Index page
 
@@ -53,11 +54,12 @@ All members were participated. From 4.10 PM until 4.40 PM
 
 Food of the day won't change as it should.
 
+
 ### Suggestion
 Possible cause may be
 
 1.) Admin didn't change the menu of the day.<br>
 2.) Machine receive the old caches. <br>
-
+3.) code on rating score is affect to menu detail page. <br>
 
 
