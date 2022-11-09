@@ -38,8 +38,8 @@ All members were participated. From 4.10 PM until 4.40 PM
 
 ### Issues
 
-   1. Unit of ingredients in menu detail page not shown.
-   2. Can not reach detail page if user is not authenticated.
+   - Unit of ingredients in menu detail page not shown.
+   - Can not reach detail page if user is not authenticated.
 
 ## 4. Index page
 
