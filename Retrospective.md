@@ -50,3 +50,14 @@
 ## What should improve 💡
 - At this point, many feature require skills. So, we should learn more skill(as we usually do).
 
+# Iteration 5 retrospective
+
+## What went well✅
+- None
+
+## What went badly🚫
+- We didn't finish the works as we planned.
+
+## What should improve 💡
+- None
+
