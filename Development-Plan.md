@@ -54,7 +54,9 @@ The former version are not good in placing the order of doing tasks. Then, we pu
 
 
 ## Comparison between the Development Plan versions.
-![HungryMe-PERT-compare](https://user-images.githubusercontent.com/88821578/198361144-ff09c3ac-e001-4a01-b5f8-c1152a753b8c.png)
+![PERT V1](https://user-images.githubusercontent.com/88821578/204015057-3bfcd50e-2ad4-4bd1-a0c0-9d954b19c4db.png)
+![PERT V2](https://user-images.githubusercontent.com/88821578/204015287-868bf1a7-cc89-4498-aabf-bd75a4817f47.png)
+![PERT V3](https://user-images.githubusercontent.com/88821578/204015395-ca9333ff-95e4-4c8c-832a-9f88304aea99.png)
 
 # Software Process
 
