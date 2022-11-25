@@ -34,28 +34,21 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 
 # Changing in Development Plan
 
-### Current Development Plan PERT Diagram
-![Current Dev Plan PERT Diagram](https://lucid.app/publicSegments/view/980f12f6-5ee8-43ba-9976-cc64e5f92591/image.png)
-
 ### 1st Version of Development Plan
 In the first version of Development Plan, we are focused on the preparation of pages such as Top-Rated Dishes, Community's Recipe, My Cookbook Page and etc. But most of these page is depending on user and rating. So, we have to do put Login, Signup sooner.
 
 Another reasons was we finished the Menu Detail Page later than expected. So, we thinking of adapting the development plan to become much more suitable for the limited of time
 
-> Gantt Chart of the 1st Version of Development Plan
-![HungryMe-Sitemap - PERT Diagram](https://user-images.githubusercontent.com/88821578/198293667-2429e3df-8e12-4c5c-9640-c61f5e5d6e13.jpeg)
+![PERT V1](https://user-images.githubusercontent.com/88821578/204015057-3bfcd50e-2ad4-4bd1-a0c0-9d954b19c4db.png)
 
 ### 2nd Version of Development Plan.
 The former version are not good in placing the order of doing tasks. Then, we put the Login, Signup tasks to have a authenticated user sooner.
 
-
-> Gantt Chart of the 2nd Version of Development Plan
-![HungryMe-Sitemap - PERT Diagram-Edited](https://user-images.githubusercontent.com/88821578/198360645-0c845c40-2573-4dfb-a4fe-1ebb22254511.png)
-
-
-## Comparison between the Development Plan versions.
-![PERT V1](https://user-images.githubusercontent.com/88821578/204015057-3bfcd50e-2ad4-4bd1-a0c0-9d954b19c4db.png)
 ![PERT V2](https://user-images.githubusercontent.com/88821578/204015287-868bf1a7-cc89-4498-aabf-bd75a4817f47.png)
+
+### Current Version of Development Plan.
+This version is familiar with the 2nd version but have more details in Authentication and in which task that required login.
+
 ![PERT V3](https://user-images.githubusercontent.com/88821578/204015395-ca9333ff-95e4-4c8c-832a-9f88304aea99.png)
 
 # Software Process
