@@ -47,7 +47,7 @@ The former version are not good in placing the order of doing tasks. Then, we pu
 ![PERT V2](https://user-images.githubusercontent.com/88821578/204015287-868bf1a7-cc89-4498-aabf-bd75a4817f47.png)
 
 ### Current Version of Development Plan.
-This version is familiar with the 2nd version but have more details in Authentication and in which task that required login.
+This version is similar with the 2nd version but have more details in Authentication and in which task that required login.
 
 ![PERT V3](https://user-images.githubusercontent.com/88821578/204015395-ca9333ff-95e4-4c8c-832a-9f88304aea99.png)
 
