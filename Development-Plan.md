@@ -12,25 +12,21 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 |3|24 Oct - 29 Oct.|1. Users can login, logout and sign Up.|Users can sign up, login, logout.|
 |   |   |2.Add a link to “Login” to the foods index page|   |
 |4|31 Oct. - 5 Nov.|1. Login with Google(OAuth)|Suggestion feature works.|
-| |   |2. Register with Google(OAuth)|Authenticated users can rate and review the suggestions menu.|
-| |    |3. Improve the navigation and page layout.|An authenticated user can rate only once.|
-|   |   |4. Externalize configuration data for security and portability.|Rating score visible for everyone.|
-|   |   |5. Show the Suggested food||
-|   |   | - filtered by ingredients, allergy, user’s rating, calories|   |
-|   |   |6. Users can rate the menu and review the suggestions menu.|   |
-|   |   |7. Users can’t rating again if he is already voted|   |
-|   |   |8. Everyone can see the rating score of each menu.|   |
+| |   |2. Improve the navigation and page layout.|Authenticated users can rate and review the suggestions menu.|
+| |    |3. Externalize configuration data for security and portability.|An authenticated user can rate only once.|
+|   |   |4. Show the Suggested food|Rating score visible for everyone.|
+|   |   | - filtered by sweetness, user’s rating, energy||
+|   |   |5. Users can rate the menu and review the suggestions menu.|   |
+|   |   |6. Everyone can see the rating score of each menu.|   |
 |5|7 Nov. - 12 Nov.|1. Build Top Rated-Dished|Pages can open from the External content button.|
-|   |   |2. Build My Cookbook page|   |
+|   |   |2. Build Community Food page|   |
 |   |   |3. Build History page|   |
-|   |   |4. Community’s Recipe|   |
-|   |   |5. Embed pages on the External content button on the navigation bar.|   |
+|   |   |4. Embed pages on the External content button on the navigation bar.|   |
 |6|14 Nov - 19 Nov.|1. Deploy web application.|We don’t have to runserver every time we want to use the Web App.|
 |   |   |2. Receive feedback to improve Web App.|Get feedback from users.|
-|7|21 Nov - 26 Nov.|1. Improve the user's experience.|   |
+|Polish Period|21 Nov - 26 Nov.|1. Improve the user's experience.|   |
 |   |   |2. Implement the optional features.|   |
-|8|28 Nov - 2 Dec.|Must succeed all main Feature and Add documentation.|Add documentation to the GitHub repository.|
-|   |   |   |Succeed all main features.|
+
 
 # Changing in Development Plan
 
@@ -46,10 +42,11 @@ The former version are not good in placing the order of doing tasks. Then, we pu
 
 ![PERT V2](https://user-images.githubusercontent.com/88821578/204015287-868bf1a7-cc89-4498-aabf-bd75a4817f47.png)
 
-### Current Version of Development Plan.
+### 3rd Version of Development Plan.
 This version is similar with the 2nd version but have more details in Authentication and in which task that required login.
+![Screenshot 2565-11-30 at 10 53 05 PM](https://user-images.githubusercontent.com/88821578/204968853-d7df0195-5ebd-4088-b281-de9bb5880d00.png)
 
-![PERT V3](https://user-images.githubusercontent.com/88821578/204015395-ca9333ff-95e4-4c8c-832a-9f88304aea99.png)
+
 
 # Software Process
 
