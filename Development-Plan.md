@@ -24,8 +24,9 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 |   |   |4. Embed pages on the External content button on the navigation bar.|   |
 |6|14 Nov - 19 Nov.|1. Deploy web application.|We don’t have to runserver every time we want to use the Web App.|
 |   |   |2. Receive feedback to improve Web App.|Get feedback from users.|
-|Polish Period|21 Nov - 26 Nov.|1. Improve the user's experience.|   |
+|Polish Period|21 Nov - 6 Dec.|1. Improve the user's experience.|   |
 |   |   |2. Implement the optional features.|   |
+| | |3. Fix the Defect and bugs| |
 
 
 # Changing in Development Plan
