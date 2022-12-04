@@ -61,3 +61,14 @@
 ## What should improve 💡
 - None
 
+# Iteration 6 retrospective
+
+## What went well✅
+- Our team seen the same picture of what we are doing
+- We are keep working well
+
+## What went badly🚫
+- Many bug found. But it normal for dev life 🥲 
+
+##What should improve💡
+- None
